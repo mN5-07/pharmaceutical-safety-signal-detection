@@ -1,0 +1,25 @@
+# Data processing
+polars
+numpy
+pyarrow
+
+# Statistical analysis
+scipy
+
+# Data visualization
+matplotlib
+seaborn
+
+# Database
+sqlalchemy
+psycopg[binary]
+
+# Jupyter environment
+jupyterlab
+ipykernel
+
+# Configuration
+python-dotenv
+
+# Testing
+pytest
